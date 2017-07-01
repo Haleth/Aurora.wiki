@@ -14,7 +14,7 @@ This is used with the internal definition of `CUSTOM_CLASS_COLORS`. It is called
     colorsHaveChanged: Boolean - Whether or not a color has been changed.
 
 ### private.classColorsInit() ###
-This is used with the internal definition of `CUSTOM_CLASS_COLORS`. It is called just after `CUSTOM_CLASS_COLORS` is defined in order to populate it with saved var data. If this is not defined, `CUSTOM_CLASS_COLORS` will be cloned from `RAID_CLASS_COLORS`.
+This is used with the internal definition of `CUSTOM_CLASS_COLORS`. It is called just after `CUSTOM_CLASS_COLORS` is defined in order to populate it with color data. If this is not defined, `CUSTOM_CLASS_COLORS` will be cloned from `RAID_CLASS_COLORS`.
 
 **Arguments**
 
