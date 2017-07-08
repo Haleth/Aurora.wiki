@@ -1,5 +1,10 @@
 There are a number of functions and tables that are available to addons hosting Aurora. There are also a few functions and tables that the hosting addon can define to customize how Aurora skins the UI.
 
+# Predefined Tables #
+
+### private.highlightColor ###
+This is a [ColorMixin](https://github.com/Gethe/wow-ui-source/blob/live/SharedXML/Util.lua#L565) and contains the color definition for highlights across the UI. `highlightColor` is used in hover events for buttons, as well as an accent color in other contexts. By default, this will be set to the player's class color.
+
 # Predefined Functions #
 
 ### private.classColorsReset(colors) ###
