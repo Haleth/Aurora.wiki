@@ -1,5 +1,5 @@
 # Aurora.Base #
-This contains the most basic skinning functions that all skins use.
+This contains the most basic skinning functions that any skin could use.
 
 ### Base.SetHighlight(button, highlightType) ###
 This will use HookScript to change the highlight texture. For `OnEnter` it is set to whatever is defined in [`private.highlightcolor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatehighlightcolor). For `OnLeave` it is set to [`private.normalColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatenormalcolor) or for backdrop types it is set to [`private.buttonColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatebuttoncolor).
