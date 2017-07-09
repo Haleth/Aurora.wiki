@@ -5,6 +5,13 @@ There are a number of functions and tables that are available to addons hosting 
 ### private.highlightColor ###
 This is a [ColorMixin](https://github.com/Gethe/wow-ui-source/blob/live/SharedXML/Util.lua#L565) and contains the color definition for highlights across the UI. `highlightColor` is used in hover events for buttons, as well as an accent color in other contexts. By default, this will be set to the player's class color.
 
+### private.buttonColor ###
+This is a [ColorMixin](https://github.com/Gethe/wow-ui-source/blob/live/SharedXML/Util.lua#L565) and contains the color definition used for buttons. By default, this is set to an opaque dark grey color (20%).
+
+### private.frameColor ###
+This is a [ColorMixin](https://github.com/Gethe/wow-ui-source/blob/live/SharedXML/Util.lua#L565) and contains the color definition the primary frame background. By default, this will be a black with an alpha value of 60%.
+
+
 # Predefined Functions #
 
 ### private.classColorsReset(colors) ###
