@@ -10,7 +10,7 @@ This contains all of the functions used to skin a specific template.
 This contains the most basic skinning functions that all skins use.
 
 ### Aurora.SetHighlight(button, highlightType) ###
-This will use HookScript to change the highlight texture. For `OnEnter` it is set to whatever is defined in [`private.highlightcolor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatehighlightcolor). For `OnLeave` it is set to white.
+This will use HookScript to change the highlight texture. For `OnEnter` it is set to whatever is defined in [`private.highlightcolor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatehighlightcolor). For `OnLeave` it is set to [`private.normalColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatenormalColor).
 
 **Arguments**
  * `button` - button widget
