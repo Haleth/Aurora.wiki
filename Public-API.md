@@ -10,14 +10,14 @@ This contains all of the functions used to skin a specific template.
 This contains the most basic skinning functions that all skins use.
 
 ### Aurora.SetHighlight(button, highlightType) ###
-This will use HookScript to change the highlight texture. For `OnEnter` it is set to whatever is defined in [`private.highlightcolor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatehighlightcolor). For `OnLeave` it is set to [`private.normalColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatenormalColor).
+This will use HookScript to change the highlight texture. For `OnEnter` it is set to whatever is defined in [`private.highlightcolor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatehighlightcolor). For `OnLeave` it is set to [`private.normalColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatenormalcolor).
 
 **Arguments**
  * `button` - button widget
  * `highlightType` - A string of value "color", "texture", or "backdrop"
 
 ### Aurora.SetBackdrop(frame, r, g, b[, a]) ###
-This will use HookScript to change the highlight texture. For `OnEnter` it is set to whatever is defined in [`private.highlightcolor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatehighlightcolor). For `OnLeave` it is set to [`private.buttonColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatebuttonColor).
+This will use HookScript to change the highlight texture. For `OnEnter` it is set to whatever is defined in [`private.highlightcolor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatehighlightcolor). For `OnLeave` it is set to [`private.buttonColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatebuttoncolor).
 
 **Arguments**
  * `frame` - button widget
