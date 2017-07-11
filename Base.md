@@ -22,7 +22,7 @@ This will use HookScript to change the highlight texture. For `OnEnter` it is se
 
 
 ### Base.SetBackdrop(frame, r, g, b[, a]) ###
-This will use HookScript to change the highlight texture. For `OnEnter` it is set to whatever is defined in [`private.highlightcolor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatehighlightcolor). For `OnLeave` it is set to [`private.buttonColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privatebuttoncolor).
+This will apply a backdrop to the `frame`. If a color is not supplied, [`private.frameColor`](https://github.com/Haleth/Aurora/wiki/Private-API#privateframecolor) will be used. If an alpha value is not provided, 
 
 **Arguments**
  * `frame` - frame widget
