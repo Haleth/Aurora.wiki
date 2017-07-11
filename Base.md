@@ -2,7 +2,7 @@
 This contains the most basic skinning functions that any skin could use.
 
 ### Base.CropIcon(texture[, parent]) ###
-This will crop an icon via `SetTexCoord` to remove its border. If `parent` is supplied, a new texture will be created to act as a new black border for the icon.
+This will crop an icon via `SetTexCoord` to remove the built in border. If `parent` is supplied, a new texture will be created to act as a new black border for the icon.
 
 **Arguments**
  * `texture` - texture widget
