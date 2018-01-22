@@ -117,6 +117,9 @@ Check if there is already a composite texture with the given name.
 **Arguments**
  * `textureName` - String: the name of a possibly registered composite texture
 
+**Returns**
+ * `isRegistered` - Boolean: if the given name is registered
+
 
 [Backdrop]: https://github.com/Haleth/Aurora/wiki/Definitions#backdrop
 [ColorTable]: https://github.com/Haleth/Aurora/wiki/Definitions#color-table
