@@ -6,7 +6,7 @@ There are a number of functions and tables that are available to addons hosting 
 The major and minor versions of the current API. This is independent of the addon version and generally follows [semver](https://semver.org/)
 
 ### private.disabled - _table_ ###
-A list of specific UI elements that should not be skinned. Due to the spread out nature of some of these elements the possible keys are hard coded and include:
+A list of specific UI element groups that should not be skinned. Due to the spread out nature of some of these elements the possible keys are hard coded. Below are the available keys; their values are Boolean.
 
   * `bags`
   * `fonts`
@@ -19,6 +19,15 @@ This is used to reset a color table to the default `RAID_CLASS_COLORS` values. A
 **Arguments**
  * `colors` - [ColorTable]?
  * `noMeta` - boolean
+
+### private.font - _table_ ###
+WoW uses four fonts across the entire UI. This table defines the path to a new font which will replace the associated default font. Below are the available keys; their values are String, the file path to the font.
+
+  * `normal` - Replaces Frizz Quadrata
+  * `chat` - Replaces Arial Narrow
+  * `crit` - Replaces Skurri
+  * `header` - replaces Morpheus
+
 
 # Undefined Values #
 
