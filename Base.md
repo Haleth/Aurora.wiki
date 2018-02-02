@@ -8,17 +8,6 @@ Allows an external addon to add a skinning function for the specified AddOn. `fu
  * `addonName` - String: the name of the AddOn to be skinned
  * `func` - Function: used to skin the AddOn
 
-### Base.CreateColor(r, g, b[, a]) ###
-Creates a new [ColorTable] using the provided color values. `a` will default to `1` if not defined.
-
-**Arguments**
- * `r`, `g`, `b` - Number: 0 - 1 to represent a color
- * `a` - Number: 0 - 1 to represent the alpha value of the color (optional)
-
-**Returns**
- * `color` - [ColorTable]
-
-
 ### Base.CropIcon(texture[, parent]) ###
 This will crop an icon to remove the built in border. If `parent` is supplied, a new texture will be created to act as a new black border for the icon.
 
@@ -39,7 +28,7 @@ Applies a [backdrop] to `frame` using the given options table.
 
 
 ### Base.SetBackdrop(frame[, r, g, b[, a]]) ###
-Applies a basic single color [backdrop] to `frame`. If a color is not supplied, [`Aurora.frameColor`](https://github.com/Haleth/Aurora/wiki/Public-API#auroraframecolor---colortable) will be used. `a` will default to `1` if not defined.
+Applies a basic single color [backdrop] to `frame`. If a color is not supplied, [`Color.frame`](https://github.com/Haleth/Aurora/wiki/Color#colorframe---colortable) will be used. `a` will default to `1` if not defined.
 
 **Arguments**
  * `frame` - UI Widget: a Frame
@@ -52,7 +41,7 @@ Applies a basic single color [backdrop] to `frame`. If a color is not supplied, 
 
 
 ### Base.SetBackdropColor(frame[, r, g, b[, a]]) ###
-Sets the background and border color for `frame`. If a color is not supplied, [`Aurora.frameColor`](https://github.com/Haleth/Aurora/wiki/Public-API#auroraframecolor---colortable) will be used. `a` will default to `1` if not defined.
+Sets the background and border color for `frame`. If a color is not supplied, [`Color.frame`](https://github.com/Haleth/Aurora/wiki/Color#colorframe---colortable) will be used. `a` will default to `1` if not defined.
 
 **Arguments**
  * `frame` - UI Widget: a Frame
