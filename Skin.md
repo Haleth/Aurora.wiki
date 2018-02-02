@@ -1,0 +1,1 @@
+This table hold the functions that will fully skin a specific template. To skin a frame you would simply call `Skin[template]`, where `template` is the FrameXML template that the frame inherits from.
