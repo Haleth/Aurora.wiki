@@ -3,5 +3,6 @@
 * [Public API](https://github.com/Haleth/Aurora/wiki/Public-API)
   - [Base](https://github.com/Haleth/Aurora/wiki/Base)
   - [Color](https://github.com/Haleth/Aurora/wiki/Color)
+  - [Util](https://github.com/Haleth/Aurora/wiki/Util)
   - [Hook](https://github.com/Haleth/Aurora/wiki/Hook)
   - [Skin](https://github.com/Haleth/Aurora/wiki/Skin)
