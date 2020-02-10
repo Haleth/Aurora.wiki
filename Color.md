@@ -1,9 +1,7 @@
 A rainbow of predefined colors as well as a few color modification
-functions. These all use a custom [ColorMixin] when manipulating colors.
-Contains predefined colors as well as a few methods to create or modify
-colors.
-
-[ColorMixin]: https://github.com/Haleth/Aurora/wiki/Color#colormixin
+functions. These all use a custom [[ColorMixin]] when manipulating
+colors. Contains predefined colors as well as a few methods to create
+or modify colors.
 
 ***
 
