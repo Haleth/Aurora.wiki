@@ -4,6 +4,4 @@
   - [Base](https://github.com/Haleth/Aurora/wiki/Base)
   - [Color](https://github.com/Haleth/Aurora/wiki/Color)
   - [Hook](https://github.com/Haleth/Aurora/wiki/Hook)
-  - [Scale](https://github.com/Haleth/Aurora/wiki/Scale)
   - [Skin](https://github.com/Haleth/Aurora/wiki/Skin)
-* [Definitions](https://github.com/Haleth/Aurora/wiki/Definitions)
