@@ -1,4 +1,4 @@
-This is an extention of Blizzard's own [ColorMixin]. Created using
+This is an extension of Blizzard's own [ColorMixin]. Created using
 [Color.Create].
 
 [ColorMixin]: https://github.com/Gethe/wow-ui-source/blob/live/SharedXML/Util.lua#L683
@@ -11,7 +11,7 @@ This is an extention of Blizzard's own [ColorMixin]. Created using
 This extends the original method by adding two additional properties,
 `self.colorStr` and `self.isAchromatic`.
 
-* `colorStr` - the hex representaion of the color _(string)_
+* `colorStr` - the hex representation of the color _(string)_
 * `isAchromatic` - weather or not the color is gray-scale _(boolean)_
 
 ***

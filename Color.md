@@ -93,7 +93,7 @@ are in red, green, blue order.
 * `Color.white` - 1, 1, 1
 
 
-These colors are used extensivly in the UI skins.
+These colors are used extensively in the UI skins.
 
 * `Color.highlight` - defaults to the player's class color
 * `Color.button` - defaults to `Color.grayDark`
