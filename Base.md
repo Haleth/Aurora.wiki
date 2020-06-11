@@ -14,7 +14,7 @@ addonName.
 
 ***
 
-### Base.GetSkinList()
+### Base.GetAddonSkins()
 
 Returns a list of all non-Blizzard AddOn skins.
 
