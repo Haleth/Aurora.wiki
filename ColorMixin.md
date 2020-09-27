@@ -6,7 +6,7 @@ This is an extension of Blizzard's own [ColorMixin]. Created using
 
 ***
 
-### ColorMixin:SetRGBA(_r, g, b, a_)
+### 
 
 This extends the original method by adding two additional properties,
 `self.colorStr` and `self.isAchromatic`.
@@ -16,24 +16,24 @@ This extends the original method by adding two additional properties,
 
 ***
 
-### ColorMixin:IsEqualTo(_otherColor_ or _r, g, b, a_)
+### 
 
 This extends the original method by adding support for non-object colors.
 
 ***
 
-### ColorMixin:Hue(_delta_)
+### 
 
 See Color.Hue
 
 ***
 
-### ColorMixin:Saturation(_delta_)
+### 
 
 See Color.Saturation
 
 ***
 
-### ColorMixin:Lightness(_delta_)
+### 
 
 See Color.Lightness

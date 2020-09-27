@@ -7,7 +7,7 @@ Aurora also provides an implementation of [[CUSTOM_CLASS_COLORS]].
 
 ***
 
-### Color.Create(_r, g, b[, a]_)
+### 
 
 Create a new color with the given color values. If `a` is not provided,
 it defaults to `1`.
@@ -23,7 +23,7 @@ it defaults to `1`.
 
 ***
 
-### Color.Hue(_color, delta_)
+### 
 
 Create a new color where its hue is offset by a percentage from the hue
 of the given color. `color` can be a ColorMixin or a table with `r`,
@@ -38,7 +38,7 @@ of the given color. `color` can be a ColorMixin or a table with `r`,
 
 ***
 
-### Color.Saturation(_color, delta_)
+### 
 
 Create a new color where its saturation is offset by a percentage from
 the saturation of the given color. `color` can be a ColorMixin or a
@@ -53,7 +53,7 @@ table with `r`, `g`, and `b` keys.
 
 ***
 
-### Color.Lightness(_color, delta_)
+### 
 
 Create a new color where its lightness is offset by a percentage from
 the lightness of the given color. `color` can be a ColorMixin or a
@@ -68,7 +68,7 @@ table with `r`, `g`, and `b` keys.
 
 ***
 
-### Color.color
+### 
 
 A range of predetermined colors are also available. The values listed
 are in red, green, blue order.
