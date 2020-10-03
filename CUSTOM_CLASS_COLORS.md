@@ -8,7 +8,7 @@ implementation of this idea.
 
 ***
 
-### 
+### CUSTOM_CLASS_COLORS:RegisterCallback(_handler_ or _method, handler_)
 
 Registers a function to be called when values in `CUSTOM_CLASS_COLORS`
 are changed.
@@ -24,7 +24,7 @@ or
 
 ***
 
-### 
+### CUSTOM_CLASS_COLORS:UnregisterCallback(_handler_ or _method, handler_)
 
 Removes a function from the callback registry, so it will no longer be
 called when class colors are changed.
@@ -40,13 +40,13 @@ or
 
 ***
 
-### 
+### CUSTOM_CLASS_COLORS:NotifyChanges()
 
 Notifies other addons that class colors have changed.
 
 ***
 
-### 
+### CUSTOM_CLASS_COLORS:GetClassToken(_className_)
 
 Returns the locale-independent token (eg. "WARLOCK") for the specified
 localized class name (eg. "Warlock" or "Hexenmeister").

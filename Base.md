@@ -2,7 +2,7 @@ These are most basic skinning functions and are the foundation of every skin in 
 
 ***
 
-### 
+### Base.AddSkin(_addonName, func_)
 
 Allows an external addon to add a skinning function for the specified
 AddOn. `func` will run when the `ADDON_LOADED` event is triggered for
@@ -14,7 +14,7 @@ addonName.
 
 ***
 
-### 
+### Base.GetAddonSkins()
 
 Returns a list of all non-Blizzard AddOn skins.
 
@@ -23,7 +23,7 @@ Returns a list of all non-Blizzard AddOn skins.
 
 ***
 
-### 
+### Base.CropIcon(_texture[, parent]_)
 
 Sets texture coordinates to just inside a square icon's built-in border.
 If the optional second argument is provided, an other texture will be
